@@ -19,6 +19,10 @@ A connector only reports active telemetry after it receives an authenticated eve
 
 AgentShield records analyst decisions. It does not execute endpoint isolation, account suspension, or other containment. Evidence registration stores metadata and SHA-256 references; the evidence files remain in storage controlled by the operator.
 
+## Public Render profile
+
+The Render Blueprint publishes a separate, read-only visitor workspace from three explicitly allowlisted static files in public-demo. It presents a fictional incident, a completed review timeline, About, and a case study. It has no API, ingestion, external connectors, user records, secrets, or persistent storage. It does not serve the local Python/React app or operational data. No environment variables are required for the static site.
+
 ## Requirements
 
 - Python 3.14 (project dependencies are pinned in `uv.lock`)
