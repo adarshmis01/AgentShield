@@ -1,0 +1,66 @@
+[
+  {
+    "id": "AS-SAMPLE-001",
+    "title": "Repeated sign-in alerts",
+    "area": "Identity",
+    "summary": "Several review alerts refer to one fictional test account. Service activity remains normal.",
+    "evidence": [
+      {
+        "label": "Alert correlation",
+        "detail": "The review queue groups three related alerts under the same account.",
+        "level": "signal"
+      },
+      {
+        "label": "Service status",
+        "detail": "No service interruption is recorded in this case.",
+        "level": "context"
+      },
+      {
+        "label": "Owner confirmation",
+        "detail": "The account owner has not yet verified the activity.",
+        "level": "gap"
+      }
+    ]
+  },
+  {
+    "id": "AS-SAMPLE-002",
+    "title": "Order processing interruption",
+    "area": "Service continuity",
+    "summary": "The fictional order desk reports delays while its primary processing service is unavailable.",
+    "evidence": [
+      {
+        "label": "Operations confirmation",
+        "detail": "The operations lead confirmed delayed order processing.",
+        "level": "confirmed"
+      },
+      {
+        "label": "Continuity update",
+        "detail": "The desk is tracking queued orders with its contingency process.",
+        "level": "context"
+      },
+      {
+        "label": "Recovery validation",
+        "detail": "The team has not yet confirmed normal processing.",
+        "level": "gap"
+      }
+    ]
+  },
+  {
+    "id": "AS-SAMPLE-003",
+    "title": "Unconfirmed backup warning",
+    "area": "Recovery",
+    "summary": "A fictional service owner received a backup status warning that has not been independently confirmed.",
+    "evidence": [
+      {
+        "label": "Status notification",
+        "detail": "One backup status warning is recorded in the sample queue.",
+        "level": "signal"
+      },
+      {
+        "label": "Service owner check",
+        "detail": "The service owner has not confirmed the warning.",
+        "level": "gap"
+      }
+    ]
+  }
+]

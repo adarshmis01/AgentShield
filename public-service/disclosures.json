@@ -1,0 +1,20 @@
+[
+  {
+    "id": "clorox-2024",
+    "title": "Clorox: restoring order processing",
+    "publisher": "The Clorox Company / SEC EDGAR",
+    "date": "FY2024 annual report",
+    "scope": "Business continuity and recovery",
+    "summary": "Clorox reported that the incident disrupted order processing and product availability. It used manual processing during recovery before returning to automated ordering.",
+    "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107624000030/clx-20240630_d2.htm"
+  },
+  {
+    "id": "cms-change-2024",
+    "title": "Change Healthcare: maintaining access to care",
+    "publisher": "CMS / HHS",
+    "date": "2024-03-15",
+    "scope": "Service disruption and continuity",
+    "summary": "CMS described disruption to healthcare operations and outlined temporary flexibilities to help states maintain access to care.",
+    "url": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/AID/cib031524.pdf"
+  }
+]

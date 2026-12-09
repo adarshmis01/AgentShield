@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!public-service/
+public-service/*
+!public-service/service.py
+!public-service/index.html
+!public-service/style.css
+!public-service/workspace.css
+!public-service/workspace.js
+!public-service/case-study.html
+!public-service/cases.json
+!public-service/disclosures.json

@@ -117,3 +117,41 @@ npm run build
 - [MITRE ATT&CK STIX and TAXII data access](https://attack.mitre.org/resources/attack-data-and-tools/)
 - [MITRE ATT&CK data-source deprecation notice](https://attack.mitre.org/datasources/)
 - [Open Cybersecurity Schema Framework](https://ocsf.io/)
+
+## Public Docker workspace
+
+The Docker release serves the existing AgentShield visual design with an isolated
+FastAPI workspace. It includes three labeled synthetic cases, evidence cards,
+a server-computed rules-based recommendation and an analyst decision timeline.
+Decisions are kept in page memory only. Two short reporting summaries link to
+the original SEC EDGAR and CMS/HHS disclosures. Published reports and sample
+case evidence are separate.
+
+### Run the public build locally
+
+```sh
+docker build -t agentshield-public .
+docker run --rm -p 10000:10000 agentshield-public
+```
+
+Open http://localhost:10000 and choose **Explore incidents**. Pick a case,
+select **Prepare review** and then accept or defer the recommendation.
+No key, uploaded records, live integrations, operator routes or actual
+response actions are available in this release.
+
+### Deploy the Docker workspace to Render
+
+Keep the existing static site while checking the Docker release. In Render,
+create a **New Web Service**, select this GitHub repository and its `main`
+branch, select **Docker**, choose the **Free** instance type, and set the
+health check path to `/api/health`. Use the root Dockerfile and leave the
+Docker command unset. No environment variables are required. Share the new
+service URL only once the checks pass. The existing `render.yaml` still
+describes the legacy static site; importing that Blueprint will not create
+the Docker service.
+
+### Verify
+
+Run `python -m pytest tests/test_public_service.py` in a development environment
+with FastAPI, pytest and httpx installed. In the browser, check the worklist,
+evidence, both review outcomes, report links and About/case-study links.
